@@ -1,0 +1,17 @@
+node_modules/
+.env
+.DS_Store
+Thumbs.db
+*.log
+.vercel/
+.netlify/
+.railway/
+.render/
+.tools/
+.npm-cache/
+.appdata/
+.localappdata/
+AppData/
+railway-login*.log
+repo-git/
+repo-git-test/
